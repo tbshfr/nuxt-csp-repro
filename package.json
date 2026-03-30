@@ -1,0 +1,19 @@
+{
+  "name": "nuxt-csp-repro",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxtjs/seo": "5.1.0",
+    "nuxt": "^4.4.2",
+    "nuxt-security": "2.5.1",
+    "vue": "^3.5.30",
+    "vue-router": "^5.0.4"
+  }
+}
